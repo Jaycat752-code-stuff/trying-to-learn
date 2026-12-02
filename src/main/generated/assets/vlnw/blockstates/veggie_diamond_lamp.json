@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "clicked=false": {
+      "model": "vlnw:block/veggie_diamond_lamp"
+    },
+    "clicked=true": {
+      "model": "vlnw:block/veggie_diamond_lamp_on"
+    }
+  }
+}

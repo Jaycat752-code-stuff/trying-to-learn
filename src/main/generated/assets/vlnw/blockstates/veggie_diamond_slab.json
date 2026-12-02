@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "vlnw:block/veggie_diamond_slab"
+    },
+    "type=double": {
+      "model": "vlnw:block/veggie_diamond_block"
+    },
+    "type=top": {
+      "model": "vlnw:block/veggie_diamond_slab_top"
+    }
+  }
+}

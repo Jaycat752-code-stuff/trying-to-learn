@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/button",
-  "textures": {
-    "texture": "ttl:block/veggie_diamond_block"
-  }
-}

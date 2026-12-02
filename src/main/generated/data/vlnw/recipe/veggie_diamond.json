@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "vlnw:veggie_diamond_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "vlnw:veggie_diamond"
+  }
+}

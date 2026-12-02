@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "vlnw:coffee_maker_block"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "vlnw:veggie_diamond"
+  }
+}

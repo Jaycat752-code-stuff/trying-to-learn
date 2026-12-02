@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_coffee_maker_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "vlnw:coffee_maker_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "vlnw:veggie_diamond_from_coffee_maker"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_coffee_maker_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "vlnw:veggie_diamond_from_coffee_maker"
+    ]
+  }
+}

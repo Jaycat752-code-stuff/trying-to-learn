@@ -1,14 +1,14 @@
 {
   "values": [
-    "ttl:veggie_diamond_block",
-    "ttl:veggie_diamond_ore",
-    "ttl:veggie_diamond_deepslate_ore",
-    "ttl:coffee_maker_block",
-    "ttl:coffee_maker_block1",
-    "ttl:coffee_maker_block2",
-    "ttl:coffee_maker_block3",
-    "ttl:empty_coffee_maker_block",
-    "ttl:counter_top_block",
-    "ttl:wall_block"
+    "vlnw:veggie_diamond_block",
+    "vlnw:veggie_diamond_ore",
+    "vlnw:veggie_diamond_deepslate_ore",
+    "vlnw:coffee_maker_block",
+    "vlnw:coffee_maker_block1",
+    "vlnw:coffee_maker_block2",
+    "vlnw:coffee_maker_block3",
+    "vlnw:empty_coffee_maker_block",
+    "vlnw:counter_top_block",
+    "vlnw:wall_block"
   ]
 }

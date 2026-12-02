@@ -1,0 +1,72 @@
+{
+  "item.vlnw.bob_the_tomato": "Bob the Tomato",
+  "item.vlnw.larry_the_cucumber":"Larry the Cucumber",
+"item.vlnw.veggie_diamond":"Veggie Diamond",
+"item.vlnw.veggie_diamond_ore":"Veggie Diamond Ore",
+  "item.vlnw.veggie_diamond_deepslate_ore": "Veggie Diamond Deepslate Ore",
+  "item.vlnw.sheriff_star": "Bob's Sheriff's Star",
+  "item.vlnw.joppa_java": "Joppa Java",
+  "item.vlnw.coffee_beans": "Coffee Beans",
+  "item.vlnw.hairbrush": "Larry's Hairbrush",
+  "item.vlnw.coffee_maker_block": "Coffee Maker Block",
+  "item.vlnw.pizza_slice": "Pizza Slice",
+  "item.vlnw.burning_hot_veggie_diamond": "Burning Hot Veggie Diamond",
+
+  "item.vlnw.veggie_diamond_sword": "Veggie Diamond Sword",
+  "item.vlnw.veggie_diamond_axe": "Veggie Diamond Axe",
+  "item.vlnw.veggie_diamond_pickaxe": "Veggie Diamond Pickaxe",
+  "item.vlnw.veggie_diamond_shovel": "Veggie Diamond Shovel",
+  "item.vlnw.veggie_diamond_hoe": "Veggie Diamond Hoe",
+
+  "item.vlnw.beer_mug": "Beer Mug",
+  "item.vlnw.root_beer_drink": "Root Beer Drink",
+
+  "tooltip.vlnw.coffee_maker_block.tooltip": "Brew your own §6COFFEE§r with this block!",
+
+  "tooltip.vlnw.hairbrush.shift_down": "Larry's Hairbrush will make any hostile mob",
+  "tooltip.vlnw.hairbrush.shift_down1": "despawn on right_click! When it breaks, you'll",
+  "tooltip.vlnw.hairbrush.shift_down2": "wonder where your hairbrush is!",
+  "tooltip.vlnw.hairbrush": "Hold §lShift§r for summary.",
+
+
+  "tooltip.vlnw.pizza_slice.tooltip": "It's Pizza! It's delicious.",
+  "tooltip.vlnw.pizza_slice.tooltip1": "What else is there to say?",
+
+  "block.vlnw.counter_top_block": "Countertop Block",
+  "block.vlnw.wall_block": "Wall Block",
+  "block.vlnw.veggie_diamond_ore": "Veggie Diamond Ore",
+  "block.vlnw.veggie_diamond_deepslate_ore": "Veggie Diamond Deepslate Ore",
+  "block.vlnw.veggie_diamond_block": "Veggie Diamond Block",
+  "block.vlnw.coffee_maker_block": "Coffee Maker Block",
+  "block.vlnw.empty_coffee_maker_block": "Empty Coffee Maker Block",
+
+  "block.vlnw.veggie_diamond_door": "Veggie Diamond Door",
+  "block.vlnw.veggie_diamond_trapdoor": "Veggie Diamond Trapdoor",
+
+  "block.vlnw.veggie_diamond_stairs": "Veggie Diamond Stairs",
+  "block.vlnw.veggie_diamond_slab": "Veggie Diamond Slab",
+
+  "block.vlnw.veggie_diamond_fence": "Veggie Diamond Fence",
+  "block.vlnw.veggie_diamond_fence_gate": "Veggie Diamond Fence Gate",
+  "block.vlnw.veggie_diamond_wall": "Veggie Diamond wall",
+
+  "block.vlnw.veggie_diamond_button": "Veggie Diamond Button",
+  "block.vlnw.veggie_diamond_presure_plate": "Veggie Diamond Pressure Plate",
+
+  "block.vlnw.pizza": "Pizza",
+
+  "block.vlnw.veggie_diamond_lamp": "Veggie Diamond Lamp",
+
+  "itemgroup.vlnw.veggietales_adventures_items": "VeggieTales Adventures Items",
+  "itemgroup.vlnw.veggietales_adventures_blocks": "VeggieTales Adventures Blocks",
+  "itemgroup.vlnw.whatnot_items": "Whatnot Items",
+
+  "advancement.vlnw.root.title": "VeggieTales Adventures",
+  "advancement.vlnw.root.description": "Welcome to VeggieTales Adventures! There is more to discover!",
+  "advancement.vlnw.veggie_diamond.title": "Gotta Be.....Veggie Diamonds!",
+  "advancement.vlnw.veggie_diamond.description": "Obtain a Veggie Diamond.",
+  "advancement.vlnw.hairbrush.title": "Ohhhh Where is My Hairbrush?!",
+  "advancement.vlnw.hairbrush.description": "Obtain Larry's Hairbrush.",
+  "advancement.vlnw.burning_hot_veggie_diamond.title": "Why Not Cook Your Veggies?",
+  "advancement.vlnw.burning_hot_veggie_diamond.description": "Smelt a Veggie Diamond."
+}

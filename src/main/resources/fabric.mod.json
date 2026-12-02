@@ -1,8 +1,8 @@
 {
 	"schemaVersion": 1,
-	"id": "ttl",
+	"id": "vlnw",
 	"version": "${version}",
-	"name": "Trying to Learn",
+	"name": "VLNW",
 	"description": "I'm just trying to learn!",
 	"authors": [
 		"Jaycat752!"
@@ -12,21 +12,21 @@
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
 	"license": "CC0-1.0",
-	"icon": "assets/ttl/icon.png",
+	"icon": "assets/vlnw/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"net.jaycat.ttl.TryingToLearn"
+			"net.jaycat.vlnw.VLNW"
 		],
 		"fabric-datagen": [
-			"net.jaycat.ttl.TryingToLearnDataGenerator"
+			"net.jaycat.vlnw.VLNWDataGenerator"
 		],
 		"client":[
-			"net.jaycat.ttl.TryingToLearnClient"
+			"net.jaycat.vlnw.VLNWClient"
 		]
 	},
 	"mixins": [
-		"ttl.mixins.json"
+		"vlnw.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.19.5",

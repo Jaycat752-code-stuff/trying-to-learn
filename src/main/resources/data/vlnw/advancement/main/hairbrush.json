@@ -1,0 +1,33 @@
+{
+  "parent": "vlnw:main/root",
+  "display": {
+    "icon": {
+      "id": "vlnw:hairbrush"
+    },
+    "title": {
+      "translate": "advancement.vlnw.hairbrush.title"
+    },
+    "description": {
+      "translate": "advancement.vlnw.hairbrush.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "rewards": {
+    "experience": 9999
+  },
+  "criteria": {
+    "has_hairbrush": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "vlnw:hairbrush"
+          }
+        ]
+      }
+    }
+  }
+}

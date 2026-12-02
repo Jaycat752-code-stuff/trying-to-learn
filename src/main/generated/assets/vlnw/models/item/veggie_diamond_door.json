@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "vlnw:item/veggie_diamond_door"
+  }
+}

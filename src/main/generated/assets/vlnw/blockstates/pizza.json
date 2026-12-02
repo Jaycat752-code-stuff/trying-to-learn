@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "bites=0": { "model": "vlnw:block/pizza" },
+    "bites=1": { "model": "vlnw:block/pizza1" },
+    "bites=2": { "model": "vlnw:block/pizza2" },
+    "bites=3": { "model": "vlnw:block/pizza3" },
+    "bites=4": { "model": "vlnw:block/pizza4" },
+    "bites=5": { "model": "vlnw:block/pizza5" },
+    "bites=6": { "model": "vlnw:block/pizza6" }
+  }
+}
