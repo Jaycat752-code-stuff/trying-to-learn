@@ -67,11 +67,11 @@ World world = user.getWorld();
     public void appendTooltip(ItemStack stack, TooltipContext context, List<Text> tooltip, TooltipType type) {
         if(Screen.hasShiftDown()){
 
-            tooltip.add(Text.translatable("tooltip.ttl.hairbrush.shift_down"));
-            tooltip.add(Text.translatable("tooltip.ttl.hairbrush.shift_down1"));
-            tooltip.add(Text.translatable("tooltip.ttl.hairbrush.shift_down2"));
+            tooltip.add(Text.translatable("tooltip.vlnw.hairbrush.shift_down"));
+            tooltip.add(Text.translatable("tooltip.vlnw.hairbrush.shift_down1"));
+            tooltip.add(Text.translatable("tooltip.vlnw.hairbrush.shift_down2"));
         }else {
-            tooltip.add(Text.translatable("tooltip.ttl.hairbrush"));
+            tooltip.add(Text.translatable("tooltip.vlnw.hairbrush"));
 
         }
 if(stack.get(ModDataComponentTypes.COORDINATES) != null){

@@ -41,8 +41,8 @@ public static final Item COFFEE_BEANS = registerItem("coffee_beans", new Item (n
 public static final Item PIZZA_SLICE = registerItem("pizza_slice", new Item(new Item.Settings().food(ModFoodComponents.PIZZA_SLICE)){
     @Override // meehhhh I don't want to do what my parents (classes) do I want to do my own methods!
     public void appendTooltip(ItemStack stack, TooltipContext context, List<Text> tooltip, TooltipType type) {
-        tooltip.add(Text.translatable("tooltip.ttl.pizza_slice.tooltip"));
-        tooltip.add(Text.translatable("tooltip.ttl.pizza_slice.tooltip1"));
+        tooltip.add(Text.translatable("tooltip.vlnw.pizza_slice.tooltip"));
+        tooltip.add(Text.translatable("tooltip.vlnw.pizza_slice.tooltip1"));
 
         super.appendTooltip(stack, context, tooltip, type); // actually I want to do some of my parent's stuff!
     }
